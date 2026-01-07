@@ -1,0 +1,8 @@
+{
+  "name": "BELTION",
+  "description": "The ultimate productivity economy. Trade discipline for leisure. Gamified focus, habit tracking, and workout verification.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
